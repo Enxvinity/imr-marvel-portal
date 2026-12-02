@@ -1,0 +1,83 @@
+/*
+ * IMR global stylesheet: Tailwind v4 import, cinema palette tokens, and a few
+ * base rules shared by every page.
+ */
+
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b0d10;
+  --color-surface: #14181e;
+  --color-surface-raised: #1b2027;
+  --color-line: #262c35;
+  --color-line-strong: #353d48;
+  --color-text: #e7e9ec;
+  --color-muted: #8b95a3;
+  --color-faint: #5c6573;
+  --color-amber: #f2a93b;
+  --color-amber-soft: #f2a93b1f;
+  --color-crimson: #d7263d;
+  --color-crimson-soft: #d7263d1f;
+  --color-success: #4fb477;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--color-ink);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--color-amber);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-amber);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .drawer-enter {
+    animation: drawer-slide-in 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .fade-enter {
+    animation: fade-in 160ms ease-out;
+  }
+
+  @keyframes drawer-slide-in {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .drawer-enter,
+    .fade-enter {
+      animation: none;
+    }
+  }
+}
