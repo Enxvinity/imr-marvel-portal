@@ -1,0 +1,1106 @@
+[
+  {
+    "tmdb_id": 36647,
+    "title": "Blade",
+    "actors": [
+      "Wesley Snipes",
+      "N'Bushe Wright",
+      "Stephen Dorff",
+      "Kris Kristofferson",
+      "Donal Logue",
+      "Udo Kier"
+    ],
+    "release_year": 1998,
+    "franchise": "Blade",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oWT70TvbsmQaqyphCZpsnQR7R32.jpg",
+    "synopsis": "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires."
+  },
+  {
+    "tmdb_id": 36657,
+    "title": "X-Men",
+    "actors": [
+      "Hugh Jackman",
+      "Patrick Stewart",
+      "Ian McKellen",
+      "Famke Janssen",
+      "James Marsden",
+      "Halle Berry"
+    ],
+    "release_year": 2000,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bRDAc4GogyS9ci3ow7UnInOcriN.jpg",
+    "synopsis": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers."
+  },
+  {
+    "tmdb_id": 36586,
+    "title": "Blade II",
+    "actors": [
+      "Wesley Snipes",
+      "Kris Kristofferson",
+      "Norman Reedus",
+      "Ron Perlman",
+      "Leonor Varela",
+      "Thomas Kretschmann"
+    ],
+    "release_year": 2002,
+    "franchise": "Blade",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wAn6VYamKbnOtfyTZ6arVtkMzDv.jpg",
+    "synopsis": "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires."
+  },
+  {
+    "tmdb_id": 557,
+    "title": "Spider-Man",
+    "actors": [
+      "Tobey Maguire",
+      "Willem Dafoe",
+      "Kirsten Dunst",
+      "James Franco",
+      "Cliff Robertson",
+      "Rosemary Harris"
+    ],
+    "release_year": 2002,
+    "franchise": "Sony Spider-Man",
+    "poster_url": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+    "synopsis": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
+  },
+  {
+    "tmdb_id": 9480,
+    "title": "Daredevil",
+    "actors": [
+      "Ben Affleck",
+      "Jennifer Garner",
+      "Colin Farrell",
+      "Michael Clarke Duncan",
+      "Joe Pantoliano",
+      "Jon Favreau"
+    ],
+    "release_year": 2003,
+    "franchise": "Legacy Marvel",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oCDBwSkntYamuw8VJIxMRCtDBmi.jpg",
+    "synopsis": "By day, blind attorney Matt Murdock toils for justice in Hell's Kitchen. By night, he's Daredevil, The Man Without Fear - a powerful, masked vigilante stalking the dark streets with an uncanny \"radar sense\" that allows him to \"see\" with superhuman capabilities. But when the love of his life, fiery Elektra Natchios, is targeted by New York City's ruthless Kingpin of crime and his deadly assassin Bullseye, Daredevil may be about to meet his match."
+  },
+  {
+    "tmdb_id": 1927,
+    "title": "Hulk",
+    "actors": [
+      "Eric Bana",
+      "Jennifer Connelly",
+      "Sam Elliott",
+      "Josh Lucas",
+      "Nick Nolte",
+      "Paul Kersey"
+    ],
+    "release_year": 2003,
+    "franchise": "Legacy Marvel",
+    "poster_url": "https://image.tmdb.org/t/p/w500/UllIft2jLSBaay3zQyMV4GNdfy.jpg",
+    "synopsis": "Bruce Banner, a genetics researcher with a tragic past, suffers massive radiation exposure in his laboratory that causes him to transform into a raging green monster when he gets angry."
+  },
+  {
+    "tmdb_id": 36658,
+    "title": "X2",
+    "actors": [
+      "Hugh Jackman",
+      "Patrick Stewart",
+      "Ian McKellen",
+      "James Marsden",
+      "Brian Cox",
+      "Famke Janssen"
+    ],
+    "release_year": 2003,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bst4alFUXCxISwdRUKSMhhkrX1M.jpg",
+    "synopsis": "Professor Charles Xavier and his team of genetically gifted superheroes face a rising tide of anti-mutant sentiment led by Col. William Stryker. Storm, Wolverine and Jean Grey must join Magneto and Mystique to unhinge Stryker's scheme to exterminate all mutants."
+  },
+  {
+    "tmdb_id": 36648,
+    "title": "Blade: Trinity",
+    "actors": [
+      "Wesley Snipes",
+      "Jessica Biel",
+      "Ryan Reynolds",
+      "Kris Kristofferson",
+      "Dominic Purcell",
+      "Parker Posey"
+    ],
+    "release_year": 2004,
+    "franchise": "Blade",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6f7iXvPOnf83MaLB1JmPzUor1rr.jpg",
+    "synopsis": "For years, Blade has fought against the vampires in the cover of the night. But now, after falling into the crosshairs of the FBI, he is forced out into the daylight, where he is driven to join forces with a clan of human vampire hunters he never knew existed - The Nightstalkers. Together with Abigail and Hannibal, two deftly trained Nightstalkers, Blade follows a trail of blood to the ancient creature that is also hunting him - the original vampire, Dracula."
+  },
+  {
+    "tmdb_id": 558,
+    "title": "Spider-Man 2",
+    "actors": [
+      "Tobey Maguire",
+      "Kirsten Dunst",
+      "James Franco",
+      "Alfred Molina",
+      "Rosemary Harris",
+      "J.K. Simmons"
+    ],
+    "release_year": 2004,
+    "franchise": "Sony Spider-Man",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg",
+    "synopsis": "Peter Parker is going through a major identity crisis. Burned out from being Spider-Man, he decides to shelve his superhero alter ego, which leaves the city suffering in the wake of carnage left by the evil Doc Ock. In the meantime, Parker still can't act on his feelings for Mary Jane Watson, a girl he's loved since childhood. A certain anger begins to brew in his best friend Harry Osborn as well..."
+  },
+  {
+    "tmdb_id": 9738,
+    "title": "Fantastic Four",
+    "actors": [
+      "Ioan Gruffudd",
+      "Jessica Alba",
+      "Chris Evans",
+      "Michael Chiklis",
+      "Julian McMahon",
+      "Hamish Linklater"
+    ],
+    "release_year": 2005,
+    "franchise": "Fantastic Four",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4YMcYEFS8sFuW3soP1HVmgR3cSm.jpg",
+    "synopsis": "During a space voyage, four scientists are altered by cosmic rays: Reed Richards gains the ability to stretch his body; Sue Storm can become invisible; Johnny Storm controls fire; and Ben Grimm is turned into a super-strong … thing. Together, these \"Fantastic Four\" must now thwart the evil plans of Dr. Doom and save the world from certain destruction."
+  },
+  {
+    "tmdb_id": 36668,
+    "title": "X-Men: The Last Stand",
+    "actors": [
+      "Hugh Jackman",
+      "Halle Berry",
+      "Ian McKellen",
+      "Patrick Stewart",
+      "Famke Janssen",
+      "Anna Paquin"
+    ],
+    "release_year": 2006,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/a2xicU8DpKtRizOHjQLC1JyCSRS.jpg",
+    "synopsis": "When a cure is found to treat mutations, lines are drawn amongst the X-Men led by Professor Charles Xavier, and Magneto's Brotherhood of Mutants."
+  },
+  {
+    "tmdb_id": 1979,
+    "title": "Fantastic Four: Rise of the Silver Surfer",
+    "actors": [
+      "Ioan Gruffudd",
+      "Jessica Alba",
+      "Chris Evans",
+      "Michael Chiklis",
+      "Julian McMahon",
+      "Laurence Fishburne"
+    ],
+    "release_year": 2007,
+    "franchise": "Fantastic Four",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9wRfzTcMyyzkQxVDqBHv8RwuZOv.jpg",
+    "synopsis": "The Fantastic Four return to the big screen as a new and all powerful enemy threatens the Earth. The seemingly unstoppable 'Silver Surfer', but all is not what it seems and there are old and new enemies that pose a greater threat than the intrepid superheroes realize."
+  },
+  {
+    "tmdb_id": 1250,
+    "title": "Ghost Rider",
+    "actors": [
+      "Nicolas Cage",
+      "Eva Mendes",
+      "Sam Elliott",
+      "Wes Bentley",
+      "Peter Fonda",
+      "Matt Long"
+    ],
+    "release_year": 2007,
+    "franchise": "Legacy Marvel",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4quwR1VwZouD0YF9AaD72kQAjxH.jpg",
+    "synopsis": "In order to save his dying father, young stunt cyclist Johnny Blaze sells his soul to Mephistopheles and sadly parts from the pure-hearted Roxanne Simpson, the love of his life. Years later, Johnny's path crosses again with Roxanne, now a go-getting reporter, and also with Mephistopheles, who offers to release Johnny's soul if Johnny becomes the fabled, fiery 'Ghost Rider'."
+  },
+  {
+    "tmdb_id": 559,
+    "title": "Spider-Man 3",
+    "actors": [
+      "Tobey Maguire",
+      "Kirsten Dunst",
+      "James Franco",
+      "Thomas Haden Church",
+      "Topher Grace",
+      "Bryce Dallas Howard"
+    ],
+    "release_year": 2007,
+    "franchise": "Sony Spider-Man",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg",
+    "synopsis": "Peter Parker finally has the girl of his dreams, Mary Jane Watson, and New York City is in the throes of Spider-mania! But when a strange alien symbiote turns Spider-Man's suit black, his darkest demons come to light changing Spider-Man inside as well as out. Spider-Man is in for the fight of his life against a lethal mix of villains - the deadly Sandman, Venom, and the New Goblin - as well as the enemy within himself."
+  },
+  {
+    "tmdb_id": 1726,
+    "title": "Iron Man",
+    "actors": [
+      "Robert Downey Jr.",
+      "Terrence Howard",
+      "Jeff Bridges",
+      "Gwyneth Paltrow",
+      "Leslie Bibb",
+      "Shaun Toub"
+    ],
+    "release_year": 2008,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+    "synopsis": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil."
+  },
+  {
+    "tmdb_id": 1724,
+    "title": "The Incredible Hulk",
+    "actors": [
+      "Edward Norton",
+      "Liv Tyler",
+      "Tim Roth",
+      "William Hurt",
+      "Tim Blake Nelson",
+      "Ty Burrell"
+    ],
+    "release_year": 2008,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
+    "synopsis": "Scientist Bruce Banner scours the planet for an antidote to the unbridled force of rage within him: the Hulk. But when the military masterminds who dream of exploiting his powers force him back to civilization, he finds himself coming face to face with a new, deadly foe."
+  },
+  {
+    "tmdb_id": 2080,
+    "title": "X-Men Origins: Wolverine",
+    "actors": [
+      "Hugh Jackman",
+      "Liev Schreiber",
+      "Danny Huston",
+      "Lynn Collins",
+      "Kevin Durand",
+      "Dominic Monaghan"
+    ],
+    "release_year": 2009,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/yj8LbTju1p7CUJg7US2unSBk33s.jpg",
+    "synopsis": "After seeking to live a normal life after 200 years, Logan sets out to avenge a death by undergoing the mutant Weapon X program and becoming Wolverine."
+  },
+  {
+    "tmdb_id": 10138,
+    "title": "Iron Man 2",
+    "actors": [
+      "Robert Downey Jr.",
+      "Gwyneth Paltrow",
+      "Don Cheadle",
+      "Scarlett Johansson",
+      "Sam Rockwell",
+      "Mickey Rourke"
+    ],
+    "release_year": 2010,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
+    "synopsis": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances - and confront powerful enemies."
+  },
+  {
+    "tmdb_id": 1771,
+    "title": "Captain America: The First Avenger",
+    "actors": [
+      "Chris Evans",
+      "Hayley Atwell",
+      "Sebastian Stan",
+      "Tommy Lee Jones",
+      "Hugo Weaving",
+      "Dominic Cooper"
+    ],
+    "release_year": 2011,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+    "synopsis": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort. Rogers must stop the Red Skull - Adolf Hitler's ruthless head of weaponry, and the leader of an organization that intends to use a mysterious device of untold powers for world domination."
+  },
+  {
+    "tmdb_id": 10195,
+    "title": "Thor",
+    "actors": [
+      "Chris Hemsworth",
+      "Natalie Portman",
+      "Tom Hiddleston",
+      "Anthony Hopkins",
+      "Stellan Skarsgård",
+      "Kat Dennings"
+    ],
+    "release_year": 2011,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+    "synopsis": "Against his father Odin's will, The Mighty Thor - a powerful but arrogant warrior god - recklessly reignites an ancient war. Thor is cast down to Earth and forced to live among humans as punishment. Once here, Thor learns what it takes to be a true hero when the most dangerous villain of his world sends the darkest forces of Asgard to invade Earth."
+  },
+  {
+    "tmdb_id": 49538,
+    "title": "X-Men: First Class",
+    "actors": [
+      "James McAvoy",
+      "Michael Fassbender",
+      "Jennifer Lawrence",
+      "Rose Byrne",
+      "Kevin Bacon",
+      "January Jones"
+    ],
+    "release_year": 2011,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hNEokmUke0dazoBhttFN0o3L7Xv.jpg",
+    "synopsis": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known."
+  },
+  {
+    "tmdb_id": 1930,
+    "title": "The Amazing Spider-Man",
+    "actors": [
+      "Andrew Garfield",
+      "Emma Stone",
+      "Rhys Ifans",
+      "Denis Leary",
+      "Martin Sheen",
+      "Sally Field"
+    ],
+    "release_year": 2012,
+    "franchise": "Sony Spider-Man",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3zbb5XD0hEA8IpAcUmv1J9Rej3B.jpg",
+    "synopsis": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man."
+  },
+  {
+    "tmdb_id": 24428,
+    "title": "The Avengers",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Mark Ruffalo",
+      "Chris Hemsworth",
+      "Scarlett Johansson",
+      "Jeremy Renner"
+    ],
+    "release_year": 2012,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+    "synopsis": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!"
+  },
+  {
+    "tmdb_id": 68721,
+    "title": "Iron Man 3",
+    "actors": [
+      "Robert Downey Jr.",
+      "Gwyneth Paltrow",
+      "Don Cheadle",
+      "Guy Pearce",
+      "Rebecca Hall",
+      "Jon Favreau"
+    ],
+    "release_year": 2013,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
+    "synopsis": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona - so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution."
+  },
+  {
+    "tmdb_id": 76170,
+    "title": "The Wolverine",
+    "actors": [
+      "Hugh Jackman",
+      "Tao Okamoto",
+      "Rila Fukushima",
+      "Will Yun Lee",
+      "Svetlana Khodchenkova",
+      "Hal Yamanouchi"
+    ],
+    "release_year": 2013,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/t2wVAcoRlKvEIVSbiYDb8d0QqqS.jpg",
+    "synopsis": "Wolverine faces his ultimate nemesis - and tests of his physical, emotional, and mortal limits - in a life-changing voyage to modern-day Japan."
+  },
+  {
+    "tmdb_id": 76338,
+    "title": "Thor: The Dark World",
+    "actors": [
+      "Chris Hemsworth",
+      "Natalie Portman",
+      "Tom Hiddleston",
+      "Christopher Eccleston",
+      "Anthony Hopkins",
+      "Jaimie Alexander"
+    ],
+    "release_year": 2013,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
+    "synopsis": "Thor fights to restore order across the cosmos… but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all."
+  },
+  {
+    "tmdb_id": 100402,
+    "title": "Captain America: The Winter Soldier",
+    "actors": [
+      "Chris Evans",
+      "Samuel L. Jackson",
+      "Scarlett Johansson",
+      "Robert Redford",
+      "Sebastian Stan",
+      "Anthony Mackie"
+    ],
+    "release_year": 2014,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
+    "synopsis": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world. But when a S.H.I.E.L.D. colleague comes under attack, Steve becomes embroiled in a web of intrigue that threatens to put the world at risk. Joining forces with the Black Widow, Captain America struggles to expose the ever-widening conspiracy while fighting off professional assassins sent to silence him at every turn. When the full scope of the villainous plot is revealed, Captain America and the Black Widow enlist the help of a new ally, the Falcon. However, they soon find themselves up against an unexpected and formidable enemy - the Winter Soldier."
+  },
+  {
+    "tmdb_id": 118340,
+    "title": "Guardians of the Galaxy",
+    "actors": [
+      "Chris Pratt",
+      "Zoe Saldaña",
+      "Dave Bautista",
+      "Vin Diesel",
+      "Bradley Cooper",
+      "Lee Pace"
+    ],
+    "release_year": 2014,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+    "synopsis": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser."
+  },
+  {
+    "tmdb_id": 102382,
+    "title": "The Amazing Spider-Man 2",
+    "actors": [
+      "Andrew Garfield",
+      "Emma Stone",
+      "Jamie Foxx",
+      "Dane DeHaan",
+      "Colm Feore",
+      "Felicity Jones"
+    ],
+    "release_year": 2014,
+    "franchise": "Sony Spider-Man",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bU7nTmvmy0h3VUP01v1T2imgH6N.jpg",
+    "synopsis": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen’s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past."
+  },
+  {
+    "tmdb_id": 127585,
+    "title": "X-Men: Days of Future Past",
+    "actors": [
+      "Hugh Jackman",
+      "James McAvoy",
+      "Michael Fassbender",
+      "Patrick Stewart",
+      "Ian McKellen",
+      "Jennifer Lawrence"
+    ],
+    "release_year": 2014,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/tYfijzolzgoMOtegh1Y7j2Enorg.jpg",
+    "synopsis": "The ultimate X-Men ensemble fights a war for the survival of the species across two time periods as they join forces with their younger selves in an epic battle that must change the past - to save our future."
+  },
+  {
+    "tmdb_id": 102899,
+    "title": "Ant-Man",
+    "actors": [
+      "Paul Rudd",
+      "Michael Douglas",
+      "Evangeline Lilly",
+      "Corey Stoll",
+      "Bobby Cannavale",
+      "Anthony Mackie"
+    ],
+    "release_year": 2015,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
+    "synopsis": "Armed with the astonishing ability to shrink in scale but increase in strength, master thief Scott Lang must embrace his inner-hero and help his mentor, Doctor Hank Pym, protect the secret behind his spectacular Ant-Man suit from a new generation of towering threats. Against seemingly insurmountable obstacles, Pym and Lang must plan and pull off a heist that will save the world."
+  },
+  {
+    "tmdb_id": 99861,
+    "title": "Avengers: Age of Ultron",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Hemsworth",
+      "Mark Ruffalo",
+      "Chris Evans",
+      "Scarlett Johansson",
+      "Jeremy Renner"
+    ],
+    "release_year": 2015,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+    "synopsis": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure."
+  },
+  {
+    "tmdb_id": 271110,
+    "title": "Captain America: Civil War",
+    "actors": [
+      "Chris Evans",
+      "Robert Downey Jr.",
+      "Scarlett Johansson",
+      "Sebastian Stan",
+      "Anthony Mackie",
+      "Don Cheadle"
+    ],
+    "release_year": 2016,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+    "synopsis": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity. This polarizes opinion amongst the Avengers, causing two factions to side with Iron Man or Captain America, which causes an epic battle between former allies."
+  },
+  {
+    "tmdb_id": 293660,
+    "title": "Deadpool",
+    "actors": [
+      "Ryan Reynolds",
+      "Morena Baccarin",
+      "Ed Skrein",
+      "T.J. Miller",
+      "Gina Carano",
+      "Leslie Uggams"
+    ],
+    "release_year": 2016,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+    "synopsis": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life."
+  },
+  {
+    "tmdb_id": 284052,
+    "title": "Doctor Strange",
+    "actors": [
+      "Benedict Cumberbatch",
+      "Chiwetel Ejiofor",
+      "Rachel McAdams",
+      "Benedict Wong",
+      "Mads Mikkelsen",
+      "Tilda Swinton"
+    ],
+    "release_year": 2016,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uGBVj3bEbCoZbDjjl9wTxcygko1.jpg",
+    "synopsis": "After his career is destroyed, a brilliant but arrogant surgeon gets a new lease on life when a sorcerer takes him under her wing and trains him to defend the world against evil."
+  },
+  {
+    "tmdb_id": 246655,
+    "title": "X-Men: Apocalypse",
+    "actors": [
+      "James McAvoy",
+      "Michael Fassbender",
+      "Jennifer Lawrence",
+      "Nicholas Hoult",
+      "Oscar Isaac",
+      "Rose Byrne"
+    ],
+    "release_year": 2016,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ikA8UhYdTGpqbatFa93nIf6noSr.jpg",
+    "synopsis": "After the re-emergence of the world's first mutant, world-destroyer Apocalypse, the X-Men must unite to defeat his extinction level plan."
+  },
+  {
+    "tmdb_id": 283995,
+    "title": "Guardians of the Galaxy Vol. 2",
+    "actors": [
+      "Chris Pratt",
+      "Zoe Saldaña",
+      "Dave Bautista",
+      "Vin Diesel",
+      "Bradley Cooper",
+      "Kurt Russell"
+    ],
+    "release_year": 2017,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+    "synopsis": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage."
+  },
+  {
+    "tmdb_id": 263115,
+    "title": "Logan",
+    "actors": [
+      "Hugh Jackman",
+      "Dafne Keen",
+      "Patrick Stewart",
+      "Elizabeth Rodriguez",
+      "Boyd Holbrook",
+      "Stephen Merchant"
+    ],
+    "release_year": 2017,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
+    "synopsis": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces."
+  },
+  {
+    "tmdb_id": 315635,
+    "title": "Spider-Man: Homecoming",
+    "actors": [
+      "Tom Holland",
+      "Michael Keaton",
+      "Robert Downey Jr.",
+      "Marisa Tomei",
+      "Jon Favreau",
+      "Gwyneth Paltrow"
+    ],
+    "release_year": 2017,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
+    "synopsis": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges."
+  },
+  {
+    "tmdb_id": 284053,
+    "title": "Thor: Ragnarok",
+    "actors": [
+      "Chris Hemsworth",
+      "Mark Ruffalo",
+      "Tom Hiddleston",
+      "Cate Blanchett",
+      "Idris Elba",
+      "Jeff Goldblum"
+    ],
+    "release_year": 2017,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+    "synopsis": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela."
+  },
+  {
+    "tmdb_id": 363088,
+    "title": "Ant-Man and the Wasp",
+    "actors": [
+      "Paul Rudd",
+      "Evangeline Lilly",
+      "Michael Douglas",
+      "Hannah John-Kamen",
+      "Randall Park",
+      "Michelle Pfeiffer"
+    ],
+    "release_year": 2018,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cFQEO687n1K6umXbInzocxcnAQz.jpg",
+    "synopsis": "Just when his time under house arrest is about to end, Scott Lang once again puts his freedom at risk to help Hope van Dyne and Dr. Hank Pym dive into the quantum realm and try to accomplish, against time and any chance of success, a very dangerous rescue mission."
+  },
+  {
+    "tmdb_id": 299536,
+    "title": "Avengers: Infinity War",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Josh Brolin",
+      "Mark Ruffalo",
+      "Scarlett Johansson"
+    ],
+    "release_year": 2018,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+    "synopsis": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain."
+  },
+  {
+    "tmdb_id": 284054,
+    "title": "Black Panther",
+    "actors": [
+      "Chadwick Boseman",
+      "Michael B. Jordan",
+      "Lupita Nyong'o",
+      "Danai Gurira",
+      "Martin Freeman",
+      "Daniel Kaluuya"
+    ],
+    "release_year": 2018,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+    "synopsis": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war."
+  },
+  {
+    "tmdb_id": 383498,
+    "title": "Deadpool 2",
+    "actors": [
+      "Ryan Reynolds",
+      "Josh Brolin",
+      "Morena Baccarin",
+      "Julian Dennison",
+      "Zazie Beetz",
+      "T.J. Miller"
+    ],
+    "release_year": 2018,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg",
+    "synopsis": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life."
+  },
+  {
+    "tmdb_id": 324857,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "actors": [
+      "Shameik Moore",
+      "Jake Johnson",
+      "Hailee Steinfeld",
+      "Mahershala Ali",
+      "Brian Tyree Henry",
+      "Lily Tomlin"
+    ],
+    "release_year": 2018,
+    "franchise": "Spider-Verse",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+    "synopsis": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
+  },
+  {
+    "tmdb_id": 335983,
+    "title": "Venom",
+    "actors": [
+      "Tom Hardy",
+      "Michelle Williams",
+      "Riz Ahmed",
+      "Scott Haze",
+      "Reid Scott",
+      "Jenny Slate"
+    ],
+    "release_year": 2018,
+    "franchise": "Venom",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2uNW4WbgBXL25BAbXGLnLqX71Sw.jpg",
+    "synopsis": "Investigative journalist Eddie Brock attempts a comeback following a scandal, but accidentally becomes the host of Venom, a violent, super powerful alien symbiote. Soon, he must rely on his newfound powers to protect the world from a shadowy organization looking for a symbiote of their own."
+  },
+  {
+    "tmdb_id": 299534,
+    "title": "Avengers: Endgame",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Mark Ruffalo",
+      "Chris Hemsworth",
+      "Scarlett Johansson",
+      "Jeremy Renner"
+    ],
+    "release_year": 2019,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+    "synopsis": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store."
+  },
+  {
+    "tmdb_id": 299537,
+    "title": "Captain Marvel",
+    "actors": [
+      "Brie Larson",
+      "Samuel L. Jackson",
+      "Ben Mendelsohn",
+      "Jude Law",
+      "Annette Bening",
+      "Djimon Hounsou"
+    ],
+    "release_year": 2019,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+    "synopsis": "The story follows Carol Danvers as she becomes one of the universe’s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe."
+  },
+  {
+    "tmdb_id": 320288,
+    "title": "Dark Phoenix",
+    "actors": [
+      "Sophie Turner",
+      "James McAvoy",
+      "Nicholas Hoult",
+      "Tye Sheridan",
+      "Michael Fassbender",
+      "Alexandra Shipp"
+    ],
+    "release_year": 2019,
+    "franchise": "X-Men",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cCTJPelKGLhALq3r51A9uMonxKj.jpg",
+    "synopsis": "The X-Men face their most formidable and powerful foe when one of their own, Jean Grey, starts to spiral out of control. During a rescue mission in outer space, Jean is nearly killed when she's hit by a mysterious cosmic force. Once she returns home, this force not only makes her infinitely more powerful, but far more unstable. The X-Men must now band together to save her soul and battle aliens that want to use Grey's new abilities to rule the galaxy."
+  },
+  {
+    "tmdb_id": 429617,
+    "title": "Spider-Man: Far From Home",
+    "actors": [
+      "Tom Holland",
+      "Jake Gyllenhaal",
+      "Samuel L. Jackson",
+      "Marisa Tomei",
+      "Jon Favreau",
+      "Zendaya"
+    ],
+    "release_year": 2019,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
+    "synopsis": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent."
+  },
+  {
+    "tmdb_id": 497698,
+    "title": "Black Widow",
+    "actors": [
+      "Scarlett Johansson",
+      "Florence Pugh",
+      "Rachel Weisz",
+      "David Harbour",
+      "Ray Winstone",
+      "Ever Anderson"
+    ],
+    "release_year": 2021,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
+    "synopsis": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger."
+  },
+  {
+    "tmdb_id": 524434,
+    "title": "Eternals",
+    "actors": [
+      "Gemma Chan",
+      "Richard Madden",
+      "Angelina Jolie",
+      "Salma Hayek Pinault",
+      "Kumail Nanjiani",
+      "Lia McHugh"
+    ],
+    "release_year": 2021,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lFByFSLV5WDJEv3KabbdAF959F2.jpg",
+    "synopsis": "The Eternals are a team of ancient aliens who have been living on Earth in secret for thousands of years. When an unexpected tragedy forces them out of the shadows, they are forced to reunite against mankind’s most ancient enemy, the Deviants."
+  },
+  {
+    "tmdb_id": 566525,
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "actors": [
+      "Simu Liu",
+      "Tony Leung Chiu-wai",
+      "Awkwafina",
+      "Ben Kingsley",
+      "Zhang Meng'er",
+      "Fala Chen"
+    ],
+    "release_year": 2021,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
+    "synopsis": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization."
+  },
+  {
+    "tmdb_id": 634649,
+    "title": "Spider-Man: No Way Home",
+    "actors": [
+      "Tom Holland",
+      "Zendaya",
+      "Benedict Cumberbatch",
+      "Jacob Batalon",
+      "Jon Favreau",
+      "Jamie Foxx"
+    ],
+    "release_year": 2021,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+    "synopsis": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man."
+  },
+  {
+    "tmdb_id": 580489,
+    "title": "Venom: Let There Be Carnage",
+    "actors": [
+      "Tom Hardy",
+      "Woody Harrelson",
+      "Michelle Williams",
+      "Naomie Harris",
+      "Reid Scott",
+      "Stephen Graham"
+    ],
+    "release_year": 2021,
+    "franchise": "Venom",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pzKsRuKLFmYrW5Q0q8E8G78Tcgo.jpg",
+    "synopsis": "After finding a host body in investigative reporter Eddie Brock, the alien symbiote must face a new enemy, Carnage, the alter ego of serial killer Cletus Kasady."
+  },
+  {
+    "tmdb_id": 505642,
+    "title": "Black Panther: Wakanda Forever",
+    "actors": [
+      "Letitia Wright",
+      "Tenoch Huerta Mejía",
+      "Lupita Nyong'o",
+      "Danai Gurira",
+      "Winston Duke",
+      "Angela Bassett"
+    ],
+    "release_year": 2022,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+    "synopsis": "Queen Ramonda, Shuri, M’Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T’Challa’s death. As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda."
+  },
+  {
+    "tmdb_id": 453395,
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "actors": [
+      "Benedict Cumberbatch",
+      "Xochitl Gomez",
+      "Elizabeth Olsen",
+      "Chiwetel Ejiofor",
+      "Benedict Wong",
+      "Rachel McAdams"
+    ],
+    "release_year": 2022,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg",
+    "synopsis": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary."
+  },
+  {
+    "tmdb_id": 616037,
+    "title": "Thor: Love and Thunder",
+    "actors": [
+      "Chris Hemsworth",
+      "Natalie Portman",
+      "Christian Bale",
+      "Tessa Thompson",
+      "Taika Waititi",
+      "Russell Crowe"
+    ],
+    "release_year": 2022,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
+    "synopsis": "After his retirement is interrupted by Gorr the God Butcher, a galactic killer who seeks the extinction of the gods, Thor Odinson enlists the help of King Valkyrie, Korg, and ex-girlfriend Jane Foster, who now wields Mjolnir as the Mighty Thor. Together they embark upon a harrowing cosmic adventure to uncover the mystery of the God Butcher’s vengeance and stop him before it’s too late."
+  },
+  {
+    "tmdb_id": 640146,
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "actors": [
+      "Paul Rudd",
+      "Evangeline Lilly",
+      "Michael Douglas",
+      "Michelle Pfeiffer",
+      "Jonathan Majors",
+      "Kathryn Newton"
+    ],
+    "release_year": 2023,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qnqGbB22YJ7dSs4o6M7exTpNxPz.jpg",
+    "synopsis": "Super-Hero partners Scott Lang and Hope van Dyne, along with with Hope's parents Janet van Dyne and Hank Pym, and Scott's daughter Cassie Lang, find themselves exploring the Quantum Realm, interacting with strange new creatures and embarking on an adventure that will push them beyond the limits of what they thought possible."
+  },
+  {
+    "tmdb_id": 447365,
+    "title": "Guardians of the Galaxy Vol. 3",
+    "actors": [
+      "Chris Pratt",
+      "Zoe Saldaña",
+      "Dave Bautista",
+      "Karen Gillan",
+      "Pom Klementieff",
+      "Vin Diesel"
+    ],
+    "release_year": 2023,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+    "synopsis": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them."
+  },
+  {
+    "tmdb_id": 569094,
+    "title": "Spider-Man: Across the Spider-Verse",
+    "actors": [
+      "Shameik Moore",
+      "Hailee Steinfeld",
+      "Oscar Isaac",
+      "Brian Tyree Henry",
+      "Luna Lauren Vélez",
+      "Jake Johnson"
+    ],
+    "release_year": 2023,
+    "franchise": "Spider-Verse",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+    "synopsis": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
+  },
+  {
+    "tmdb_id": 609681,
+    "title": "The Marvels",
+    "actors": [
+      "Brie Larson",
+      "Teyonah Parris",
+      "Iman Vellani",
+      "Samuel L. Jackson",
+      "Zawe Ashton",
+      "Gary Lewis"
+    ],
+    "release_year": 2023,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
+    "synopsis": "When her duties send her to an anomalous wormhole linked to a Kree revolutionary, Carol's powers become entangled with that of Jersey City super-fan Kamala Khan, aka Ms. Marvel, and Carol's estranged niece, now S.A.B.E.R. astronaut Captain Monica Rambeau. Together, this unlikely trio must team up and learn to work in concert to save the universe."
+  },
+  {
+    "tmdb_id": 533535,
+    "title": "Deadpool & Wolverine",
+    "actors": [
+      "Ryan Reynolds",
+      "Hugh Jackman",
+      "Emma Corrin",
+      "Matthew Macfadyen",
+      "Dafne Keen",
+      "Jon Favreau"
+    ],
+    "release_year": 2024,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+    "synopsis": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine."
+  },
+  {
+    "tmdb_id": 912649,
+    "title": "Venom: The Last Dance",
+    "actors": [
+      "Tom Hardy",
+      "Chiwetel Ejiofor",
+      "Juno Temple",
+      "Rhys Ifans",
+      "Stephen Graham",
+      "Peggy Lu"
+    ],
+    "release_year": 2024,
+    "franchise": "Venom",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vGXptEdgZIhPg3cGlc7e8sNPC2e.jpg",
+    "synopsis": "Eddie and Venom are on the run. Hunted by both of their worlds and with the net closing in, the duo are forced into a devastating decision that will bring the curtains down on Venom and Eddie's last dance."
+  },
+  {
+    "tmdb_id": 822119,
+    "title": "Captain America: Brave New World",
+    "actors": [
+      "Anthony Mackie",
+      "Harrison Ford",
+      "Danny Ramirez",
+      "Shira Haas",
+      "Tim Blake Nelson",
+      "Carl Lumbly"
+    ],
+    "release_year": 2025,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg",
+    "synopsis": "After meeting with newly elected U.S. President Thaddeus Ross, Sam finds himself in the middle of an international incident. He must discover the reason behind a nefarious global plot before the true mastermind has the entire world seeing red."
+  },
+  {
+    "tmdb_id": 617126,
+    "title": "The Fantastic Four: First Steps",
+    "actors": [
+      "Pedro Pascal",
+      "Vanessa Kirby",
+      "Ebon Moss-Bachrach",
+      "Joseph Quinn",
+      "Ralph Ineson",
+      "Julia Garner"
+    ],
+    "release_year": 2025,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+    "synopsis": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer."
+  },
+  {
+    "tmdb_id": 986056,
+    "title": "Thunderbolts*",
+    "actors": [
+      "Florence Pugh",
+      "Sebastian Stan",
+      "Julia Louis-Dreyfus",
+      "Lewis Pullman",
+      "David Harbour",
+      "Wyatt Russell"
+    ],
+    "release_year": 2025,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
+    "synopsis": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts."
+  },
+  {
+    "tmdb_id": 1003596,
+    "title": "Avengers: Doomsday",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Pedro Pascal",
+      "Paul Rudd",
+      "Anthony Mackie"
+    ],
+    "release_year": 2026,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "tmdb_id": 969681,
+    "title": "Spider-Man: Brand New Day",
+    "actors": [
+      "Tom Holland",
+      "Sadie Sink",
+      "Tramell Tillman",
+      "Zendaya",
+      "Jacob Batalon",
+      "Jon Bernthal"
+    ],
+    "release_year": 2026,
+    "franchise": "Marvel Cinematic Universe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+    "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him - and the pressure of seeing his old friends move on without him - sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see."
+  }
+]
