@@ -16,7 +16,7 @@ export default function NotFound() {
   return (
     <div className="mx-auto max-w-lg px-4 py-24 text-center">
       <p className="text-[11px] font-semibold uppercase tracking-widest text-amber">404</p>
-      <h1 className="mt-2 font-display text-2xl font-semibold text-text">This reel is missing</h1>
+      <h1 className="mt-2 font-display text-2xl font-semibold text-text">This page is missing</h1>
       <p className="mt-2 text-sm text-muted">We could not find the page you asked for.</p>
       <Link href="/" className="mt-6 inline-block rounded bg-amber px-4 py-2 text-sm font-semibold text-ink hover:opacity-90">
         Back to the catalog
