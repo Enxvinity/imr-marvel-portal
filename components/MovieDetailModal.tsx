@@ -1,6 +1,6 @@
 /*
- * Author: [Teammate Name: Micah Grace Ramos or Millie Julianne Padua]
- * Student ID: [Student ID]
+ * Author: Millie Julianne Padua
+ * Student ID: 000730113
  * Date: December 2026
  * Description: This component shows the full details of one movie in a dialog
  * that opens when a poster is clicked. Its inputs are the selected Movie (or
@@ -25,6 +25,42 @@ export interface MovieDetailModalProps {
   onClose: () => void;
   onEdit: (movie: Movie) => void;
   onDelete: (movie: Movie) => void;
+  onPrevious?: () => void; //left arrow, when clicked will show the previous movie
+  onNext?: () => void; //right arrow, when clicked will show the next movie
+  onActorSelect?: (actorName: string) => void; //when clicked, will go to 
+}
+
+// Tab function, inside the dialog
+
+const Focusable_Selector = [
+  "a[href]",
+  "button:not([disabled])",
+  "input:not([disabled])",
+  "select:not([disabled])",
+  "textarea:not([disabled])",
+  '[tabindex]:not([tabindex="-1"])',
+].join(", ");
+
+// This will allow pressing Tab or Shift Tab in the keyboard to stay within the dialog box 
+function trapFocus(event: KeyboardEvent, dialog: HTMLElement) {
+  const focusable = Array.from(dialog.querySelectorAll<HTMLElement>(Focusable_Selector));
+  if (focusable.length === 0) {
+    event.preventDefault();
+    return;
+  }
+
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+  const active = document.activeElement;
+  const focusIsOutside = !dialog.contains(active);
+
+  if (event.shiftKey && (active === first || focusIsOutside)) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && (active === last || focusIsOutside)) {
+    event.preventDefault();
+    first.focus();
+  }
 }
 
 export default function MovieDetailModal({
@@ -34,37 +70,72 @@ export default function MovieDetailModal({
   onClose,
   onEdit,
   onDelete,
+  onPrevious,
+  onNext,
+  onActorSelect,
 }: MovieDetailModalProps) {
   const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  // The element that had focus before the modal opened, usually a poster.
+  const openerRef = useRef<HTMLElement | null>(null);
+  // The Latest callbacks, so the keyboard effect below doesn't need to re-run
+  // (and steal focus back to Close) every time the parent re-renders.
+  const handlersRef = useRef({ onClose, onPrevious, onNext, isDeleting });
   const [confirmingDeleteId, setConfirmingDeleteId] = useState<string | null>(null);
   const isOpen = movie !== null;
   const isConfirmingDelete = movie !== null && confirmingDeleteId === movie.id;
 
-  // Keyboard and scroll handling while the dialog is open.
+  useEffect(() => {
+    handlersRef.current = { onClose, onPrevious, onNext, isDeleting };
+  });
+
+  // Keyboard, focus, and scroll handling while the dialog is open.
   useEffect(() => {
     if (!isOpen) return;
+
+    // to remember who opened the ref, so focus can return/go back when closed.
+    openerRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     closeButtonRef.current?.focus();
 
     function handleKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape") onClose();
+      const { onClose, onPrevious, onNext, isDeleting } = handlersRef.current;
+
+      if (event.key === "Escape") {
+        onClose();
+      } else if (event.key === "ArrowLeft" && onPrevious && !isDeleting) {
+        event.preventDefault();
+        onPrevious();
+      } else if (event.key === "ArrowRight" && onNext && !isDeleting) {
+        event.preventDefault();
+        onNext();
+      } else if (event.key === "Tab" && dialogRef.current) {
+        trapFocus(event, dialogRef.current);
+      }
     }
+
     window.addEventListener("keydown", handleKeyDown);
+    
     return () => {
       document.body.style.overflow = previousOverflow;
       window.removeEventListener("keydown", handleKeyDown);
+      //Return focus to the poster that opened the modal (if it's still on the page)
+      const opener = openerRef.current;
+      if (opener && opener.isConnected) opener.focus();
     };
-  }, [isOpen, onClose]);
+  }, [isOpen]);
 
   if (!movie) return null;
 
   return (
     <div className="fade-enter fixed inset-0 z-40 flex items-end justify-center bg-ink/80 p-0 backdrop-blur-sm sm:items-center sm:p-6">
       {/* Backdrop click target */}
-      <button type="button" aria-label="Close details" className="absolute inset-0 cursor-default" onClick={onClose} />
+      <button type="button" tabIndex={-1} aria-label="Close details" className="absolute inset-0 cursor-default" onClick={onClose} />
 
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby="movie-detail-title"
@@ -89,14 +160,34 @@ export default function MovieDetailModal({
               </h2>
               <p className="mt-1 text-sm tabular-nums text-muted">{movie.release_year}</p>
             </div>
-            <button
-              ref={closeButtonRef}
-              type="button"
-              onClick={onClose}
-              className="rounded border border-line px-2.5 py-1 text-sm text-muted transition-colors hover:border-line-strong hover:text-text"
-            >
-              Close
-            </button>
+
+            <div className="flex shrink-0 items-center gap-1.5">
+
+              {/* Prev and Next buttons only appear when the parent provides the handlers */}
+
+              {onPrevious && ( 
+                <button type="button" onClick={onPrevious} disabled={isDeleting} aria-label="Previous movie"
+                className="rounded border border-line px-2 py-1 text-sm text-muted transition-colors hover:border-line-strong hover:text-text disabled:opacity-50">
+                ←
+                </button>  
+              )}
+
+              {onNext && ( 
+                <button type="button" onClick={onNext} disabled={isDeleting} aria-label="Next movie"
+                className="rounded border border-line px-2 py-1 text-sm text-muted transition-colors hover:border-line-strong hover:text-text disabled:opacity-50">
+                →
+                </button>  
+              )}
+
+              <button
+                ref={closeButtonRef}
+                type="button"
+                onClick={onClose}
+                className="rounded border border-line px-2.5 py-1 text-sm text-muted transition-colors hover:border-line-strong hover:text-text"
+              >
+                Close
+              </button>
+            </div>
           </div>
 
           <section className="mt-5">
@@ -104,10 +195,20 @@ export default function MovieDetailModal({
             <ul className="mt-2 flex flex-wrap gap-1.5">
               {movie.actors.map((actorName) => (
                 <li
-                  key={actorName}
-                  className="rounded-sm border border-line bg-surface-raised px-2 py-0.5 text-xs text-text"
-                >
-                  {actorName}
+                  key={actorName}>
+                    {onActorSelect ? (
+                    <button
+                    type="button"
+                    onClick={() => onActorSelect(actorName)}
+                    title={`Show films with ${actorName}`}
+                    className="rounded-sm border border-line bg-surgace-raised px-2 py-0.5 text-xs text-text transition-colors hover:border-amber hover:text-amber">
+                    {actorName}
+                    </button>  
+                    ) : (
+                      <span className="block rounded-sm border border-line bg-surface-raised px-2 py-0.5 text-xs text-text">
+                        {actorName}
+                      </span>
+                  )}
                 </li>
               ))}
             </ul>
@@ -127,8 +228,7 @@ export default function MovieDetailModal({
                 type="button"
                 onClick={() => onEdit(movie)}
                 disabled={isDeleting}
-                className="rounded bg-amber px-3.5 py-1.5 text-sm font-semibold text-ink transition-opacity hover:opacity-90 disabled:opacity-50"
-              >
+                className="rounded bg-amber px-3.5 py-1.5 text-sm font-semibold text-ink transition-opacity hover:opacity-90 disabled:opacity-50">
                 Edit movie
               </button>
 
@@ -138,16 +238,14 @@ export default function MovieDetailModal({
                     type="button"
                     onClick={() => onDelete(movie)}
                     disabled={isDeleting}
-                    className="rounded bg-crimson px-3.5 py-1.5 text-sm font-semibold text-white transition-opacity hover:opacity-90 disabled:opacity-50"
-                  >
+                    className="rounded bg-crimson px-3.5 py-1.5 text-sm font-semibold text-white transition-opacity hover:opacity-90 disabled:opacity-50">
                     {isDeleting ? "Deleting..." : "Confirm delete"}
                   </button>
                   <button
                     type="button"
                     onClick={() => setConfirmingDeleteId(null)}
                     disabled={isDeleting}
-                    className="rounded px-3 py-1.5 text-sm text-muted hover:text-text"
-                  >
+                    className="rounded px-3 py-1.5 text-sm text-muted hover:text-text">
                     Keep it
                   </button>
                 </>
@@ -155,8 +253,7 @@ export default function MovieDetailModal({
                 <button
                   type="button"
                   onClick={() => setConfirmingDeleteId(movie.id)}
-                  className="rounded border border-crimson/60 px-3.5 py-1.5 text-sm font-semibold text-crimson transition-colors hover:bg-crimson-soft"
-                >
+                  className="rounded border border-crimson/60 px-3.5 py-1.5 text-sm font-semibold text-crimson transition-colors hover:bg-crimson-soft">
                   Delete
                 </button>
               )}
