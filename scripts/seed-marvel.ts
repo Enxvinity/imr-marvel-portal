@@ -27,7 +27,8 @@ loadEnv({ path: ".env.local" });
 // Configuration
 // ---------------------------------------------------------------------------
 const SUPABASE_URL = requireEnv("NEXT_PUBLIC_SUPABASE_URL");
-const SUPABASE_SECRET_KEY = requireEnv("SUPABASE_SECRET_KEY");
+// The service role (secret) key may be stored under either name.
+const SUPABASE_SECRET_KEY = requireEnv("SUPABASE_SERVICE_ROLE_KEY", "SUPABASE_SECRET_KEY");
 const TMDB_READ_ACCESS_TOKEN = requireEnv("TMDB_READ_ACCESS_TOKEN");
 
 const TMDB_API_BASE = "https://api.themoviedb.org/3";
@@ -152,12 +153,12 @@ interface TmdbMovieDetails {
 // ---------------------------------------------------------------------------
 // Helpers
 // ---------------------------------------------------------------------------
-function requireEnv(variableName: string): string {
-  const value = process.env[variableName];
-  if (!value) {
-    throw new Error(`Missing ${variableName}. Add it to .env.local before running the seed.`);
+function requireEnv(...variableNames: string[]): string {
+  for (const variableName of variableNames) {
+    const value = process.env[variableName];
+    if (value) return value;
   }
-  return value;
+  throw new Error(`Missing ${variableNames.join(" or ")}. Add it to .env.local before running the seed.`);
 }
 
 async function tmdbGet<TResponse>(endpoint: string, params: Record<string, string> = {}): Promise<TResponse> {
