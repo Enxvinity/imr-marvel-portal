@@ -7,8 +7,10 @@
  * Movie array loaded on the server, the signed-in user (or null), and an
  * optional error message from the server query. It processes user activity
  * with React hooks: it filters the list in memory, tracks which movie is open in
- * the detail modal or the edit drawer, and calls the delete and restore server
- * actions inside transitions before refreshing the server data. The output is
+ * the detail modal or the edit drawer, lets the modal step to the previous or
+ * next film in the filtered list or filter by a clicked actor, and calls the
+ * delete and restore server actions inside transitions before refreshing the
+ * server data. The output is
  * the filter bar, the admin toolbar (admins only), the poster grid, the detail
  * modal, the form drawer, and a status banner that reports each result.
  */
@@ -76,6 +78,14 @@ export default function MovieCatalog({ movies, user, loadError }: MovieCatalogPr
     () => catalogMovies.find((movie) => movie.id === selectedMovieId) ?? null,
     [catalogMovies, selectedMovieId],
   );
+  // Position of the open movie inside the filtered list, for Previous and Next.
+  const selectedIndex = useMemo(
+    () => (selectedMovieId ? visibleMovies.findIndex((movie) => movie.id === selectedMovieId) : -1),
+    [visibleMovies, selectedMovieId],
+  );
+  const previousMovie = selectedIndex > 0 ? (visibleMovies.at(selectedIndex - 1) ?? null) : null;
+  const nextMovie =
+    selectedIndex >= 0 && selectedIndex < visibleMovies.length - 1 ? (visibleMovies.at(selectedIndex + 1) ?? null) : null;
   const drawerMovie = useMemo(
     () => (drawerState?.movieId ? (catalogMovies.find((movie) => movie.id === drawerState.movieId) ?? null) : null),
     [catalogMovies, drawerState],
@@ -93,6 +103,12 @@ export default function MovieCatalog({ movies, user, loadError }: MovieCatalogPr
   // -------------------------------------------------------------------------
   const closeDetail = useCallback(() => setSelectedMovieId(null), []);
   const closeDrawer = useCallback(() => setDrawerState(null), []);
+
+  // Clicking a cast name in the modal shows every film featuring that actor.
+  function handleActorSelect(actorName: string) {
+    setFilters({ ...DEFAULT_MOVIE_FILTERS, sortOrder: filters.sortOrder, searchText: actorName });
+    setSelectedMovieId(null);
+  }
 
   function openCreateDrawer() {
     setSelectedMovieId(null);
@@ -220,6 +236,9 @@ export default function MovieCatalog({ movies, user, loadError }: MovieCatalogPr
         onClose={closeDetail}
         onEdit={openEditDrawer}
         onDelete={handleDelete}
+        onPrevious={previousMovie ? () => setSelectedMovieId(previousMovie.id) : undefined}
+        onNext={nextMovie ? () => setSelectedMovieId(nextMovie.id) : undefined}
+        onActorSelect={handleActorSelect}
       />
 
       {isAdmin && drawerState && (

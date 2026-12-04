@@ -7,16 +7,20 @@
  * NextRequest, including any auth cookies the browser sent. It processes the
  * request by creating a Supabase server client bound to those cookies and
  * calling getClaims, which validates the access token and rotates it when it is
- * close to expiring. The output is a NextResponse that carries any refreshed
+ * close to expiring, or by passing it through untouched when the Supabase
+ * settings are missing. The output is a NextResponse that carries any refreshed
  * cookies and no-cache headers back to the browser, so server components always
  * see a valid session.
  */
 
 import { NextResponse, type NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
-import { getSupabaseEnv } from "./env";
+import { getSupabaseEnv, hasSupabaseEnv } from "./env";
 
 export async function refreshSupabaseSession(request: NextRequest): Promise<NextResponse> {
+  // Nothing to refresh without Supabase settings; let the page explain the problem.
+  if (!hasSupabaseEnv()) return NextResponse.next({ request });
+
   const { url, publishableKey } = getSupabaseEnv();
   let response = NextResponse.next({ request });
 

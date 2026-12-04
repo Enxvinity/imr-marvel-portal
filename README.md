@@ -4,10 +4,10 @@ A full-stack web portal for the **Internet Movies Rental Company (IMR)** to brow
 
 | | |
 |---|---|
-| Live site | _add your Vercel URL here_ |
-| Repository | _add your GitHub URL here_ |
+| Live site | https://imr-marvel-portal-u99n.vercel.app |
+| Repository | https://github.com/Enxvinity/imr-marvel-portal |
 | Course | Full-Stack Web Applications |
-| Team | Hardy Ahuja (000978668), Micah Grace Ramos, Millie Julianne Padua |
+| Team | Hardy Ahuja (000978668), Micah Grace Ramos (000861299), Millie Julianne Padua (000730113) |
 
 ---
 
@@ -15,12 +15,12 @@ A full-stack web portal for the **Internet Movies Rental Company (IMR)** to brow
 
 - **Movies list page (`/`)** showing every movie's **title, list of actors, and release year**, plus poster artwork and a franchise tag, in a 2 to 5 column poster grid.
 - **Add, Edit, and Delete** movies through a slide-over drawer (`components/MovieFormDrawer.tsx`) that keeps the grid visible behind it.
-- **Movie detail modal**: click any poster to see the full poster, year, franchise, full cast, and synopsis.
-- **Search and filters**: search by title or actor, filter by franchise and year, and sort by year or title.
+- **Movie detail modal**: click any poster to see the full poster, year, franchise, full cast, and synopsis. Step to the previous or next film with the arrow buttons or Left/Right keys, click a cast name to show all of that actor's films, and keyboard focus stays inside the dialog until it closes.
+- **Search and filters**: search by title or actor, filter by franchise, decade (quick filter buttons), and year, and sort by year or title.
 - **Role-based authentication** with two roles (`admin` and `user`) plus unauthenticated guests.
 - **Restore Default Catalog** (admins only) reloads the 69-film Marvel catalog from `data/marvel-default.json` in a single database transaction, so the catalog can be reset before grading.
-- **Custom static navbar** with IMR branding, active link, role badge, and Sign in / Sign out.
-- **Footer** with IMR company details, address, phone, email, hours, and copyright.
+- **Custom static navbar** with IMR branding, active link, role badge and role hint, Sign in / Sign out, and a mobile menu that closes on Escape.
+- **Footer** with IMR company details, address, phone, email, hours, quick links, a Back to top button, and copyright.
 - **Login page (`/login`)** with email and password sign in, account creation, and **one-click demo logins** for both roles.
 
 ## 2. Demo accounts
@@ -80,7 +80,11 @@ These checks were run against the live Supabase project and a production build (
 | 11 | Direct API insert/update/delete as guest and as member | Rejected by RLS (`42501` or 0 rows) | Pass |
 | 12 | Member tries to set own `role = 'admin'` | Rejected by RLS | Pass |
 | 13 | Direct insert with year 1900 as admin | Rejected by `CHECK` constraint (`23514`) | Pass |
-| 14 | `npx tsc --noEmit`, `npm run lint`, `npm run build` | Zero errors or warnings | Pass |
+| 14 | Click the "2000s" decade button | Only 2000 to 2009 films remain; Year list narrows; Reset clears it | Pass |
+| 15 | Open a poster, press Right / Left arrow | Modal steps through the filtered list; Tab stays inside; Esc returns focus to the poster | Pass |
+| 16 | Click a cast name in the modal | Modal closes; grid shows only that actor's films | Pass |
+| 17 | Phone-width screen (390 px) | Menu button opens the mobile menu; Escape closes it | Pass |
+| 18 | `npx tsc --noEmit`, `npm run lint`, `npm run build` (with and without Supabase variables) | Zero errors or warnings | Pass |
 
 ## 5. Getting started
 
@@ -139,10 +143,10 @@ app/
   page.tsx               Movies list page
   error.tsx, loading.tsx, not-found.tsx
 components/
-  Navbar.tsx             Static navbar (team track 1)
-  Footer.tsx             Company footer (team track 1)
-  MovieDetailModal.tsx   Detail dialog (team track 2)
-  MovieFilterBar.tsx     Search and filters (team track 2)
+  Navbar.tsx             Static navbar and mobile menu (Micah)
+  Footer.tsx             Company footer and quick links (Micah)
+  MovieDetailModal.tsx   Detail dialog (Millie)
+  MovieFilterBar.tsx     Search, filters, and decades (Millie)
   MovieFormDrawer.tsx    Add and edit drawer
   MovieCatalog.tsx       Page orchestration and state
   MovieCard.tsx, PosterImage.tsx, AdminToolbar.tsx
@@ -162,13 +166,15 @@ data/marvel-default.json Restorable catalog snapshot
 
 ## 8. Team and version control
 
-Each member works on a feature branch and opens a pull request into `main`. See [`TEAM_TASKS.md`](./TEAM_TASKS.md) for the task tracks and the exact Git steps.
+Each member worked on a feature branch and merged it into `main` through a pull request.
 
-| Member | Area |
-|---|---|
-| Hardy Ahuja | Architecture, database schema and RLS, auth, server actions, validation, seed script, form drawer |
-| Micah Grace Ramos | _Track chosen in TEAM_TASKS.md_ |
-| Millie Julianne Padua | _Track chosen in TEAM_TASKS.md_ |
+| Member | Student ID | Branch and PR | Area |
+|---|---|---|---|
+| Hardy Ahuja | 000978668 | `feat/core-crud-auth` (PR #1) | Architecture, database schema and RLS, auth, server actions, validation, seed script, catalog grid, form drawer |
+| Millie Julianne Padua | 000730113 | `feat/movie-modal-filters` (PR #2) | Movie detail modal (previous/next, actor filter, focus trap) and filter bar (decade quick filters) |
+| Micah Grace Ramos | 000861299 | `feat/navbar-footer` (PR #3) | Navbar (mobile menu, role hint) and footer (quick links, Back to top) |
+
+Each file's header comment names the member who wrote it.
 
 ## 9. Credits
 

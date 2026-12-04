@@ -6,9 +6,12 @@
  * top of every IMR page. Its inputs are two typed props: the signed-in user (or
  * null for a guest) and the server action that signs the user out. It processes
  * those props together with the current URL path to highlight the active link,
- * show a role badge that tells admins and standard users apart, and choose
- * between a Sign in link and a Sign out button. The output is a sticky header
- * element with the IMR brand mark, navigation links, and the account controls.
+ * show a role badge and a role hint ("Editing enabled" or "Read only"), and
+ * choose between a Sign in link and a Sign out button. On small screens it
+ * collapses the links and account controls into a menu that closes on route
+ * changes and on the Escape key, returning focus to the menu button. The output
+ * is a sticky header element with the IMR brand mark, navigation links, and the
+ * account controls.
  */
 
 "use client";
