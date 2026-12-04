@@ -6,7 +6,7 @@ A full-stack web portal for the **Internet Movies Rental Company (IMR)**. Anyone
 |---|---|
 | Live site | https://imr-marvel-portal-u99n.vercel.app |
 | Repository | https://github.com/Enxvinity/imr-marvel-portal |
-| Course | Full-Stack Web Applications |
+| Course | Fall 2026 Web Development 2 (CPRG-306-B) |
 
 ## 1. Team
 
