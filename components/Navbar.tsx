@@ -1,6 +1,6 @@
 /*
- * Author: [Teammate Name: Micah Grace Ramos or Millie Julianne Padua]
- * Student ID: [Student ID]
+ * Author: Micah Grace Ramos
+ * Student ID: 000861299
  * Date: December 2026
  * Description: This component renders the static navigation bar shown at the
  * top of every IMR page. Its inputs are two typed props: the signed-in user (or

@@ -1,6 +1,6 @@
 /*
- * Author: [Teammate Name: Micah Grace Ramos or Millie Julianne Padua]
- * Student ID: [Student ID]
+ * Author: Micah Grace Ramos
+ * Student ID: 000861299
  * Date: December 2026
  * Description: This component renders the site footer with the Internet Movies
  * Rental Company details on every page. Its inputs are a typed CompanyInfo prop
