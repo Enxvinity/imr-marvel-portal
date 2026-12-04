@@ -11,7 +11,7 @@
  * also offers a non-throwing check so pages can show a friendly message, and the
  * build can still finish, when a deployment has no Supabase settings yet. The
  * outputs are that boolean check, the shared error message, and a frozen object
- * holding the URL and publishable key for the browser, server, and middleware
+ * holding the URL and publishable key for the server and middleware
  * Supabase clients.
  */
 
