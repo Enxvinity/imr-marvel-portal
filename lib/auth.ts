@@ -7,12 +7,14 @@
  * carries the auth cookies of the current visitor. It processes that input by
  * asking Supabase Auth to verify the user and then reading the matching row in
  * public.profiles, which RLS only exposes to its owner. The outputs are
- * getSessionUser, which returns a SessionUser or null for guests, and
+ * getSessionUser, which returns a SessionUser or null for guests (and when
+ * Supabase is not configured), and
  * requireAdmin, which returns the admin user or an error message that server
  * actions pass straight back to the form.
  */
 
 import { cache } from "react";
+import { hasSupabaseEnv } from "@/lib/supabase/env";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import type { SessionUser, UserRole } from "@/types/movie";
 
@@ -21,6 +23,10 @@ import type { SessionUser, UserRole } from "@/types/movie";
 // ---------------------------------------------------------------------------
 // cache() dedupes the lookup when the layout and page both ask in one request.
 export const getSessionUser = cache(async function getSessionUser(): Promise<SessionUser | null> {
+  // Without Supabase settings nobody can be signed in, so render as a guest
+  // instead of crashing the page (or the build of the 404 page).
+  if (!hasSupabaseEnv()) return null;
+
   const supabase = await createSupabaseServerClient();
 
   // getUser verifies the token with Supabase Auth instead of trusting the cookie.

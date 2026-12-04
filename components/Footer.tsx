@@ -2,13 +2,16 @@
  * Author: Micah Grace Ramos
  * Student ID: 000861299
  * Date: December 2026
- * Description: This component renders the site footer with the Internet Movies
- * Rental Company details on every page. Its inputs are a typed CompanyInfo prop
- * holding the name, tagline, address, phone, email, and hours, plus the current
- * year for the copyright line. It processes those props into three columns for
- * the brand summary, the visit address, and the contact links, turning the
- * phone and email into tel: and mailto: links so they work on phones. The output
- * is a semantic footer element with an address block and a copyright notice.
+ * Description: This client component renders the site footer with the
+ * Internet Movies Rental Company details on every page. Its inputs are a typed
+ * CompanyInfo prop holding the name, tagline, address, phone, email, and hours,
+ * plus the current year for the copyright line. It processes those props into
+ * four columns for the brand summary, the visit address, the contact links, and
+ * the quick links, turning the phone and email into tel: and mailto: links so
+ * they work on phones. A Back to top button scrolls smoothly to the top of the
+ * page, or jumps there when the visitor prefers reduced motion. The output is a
+ * semantic footer element with an address block, quick links, and a copyright
+ * notice.
  */
 
 "use client";
